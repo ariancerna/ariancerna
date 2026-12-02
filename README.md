@@ -4,7 +4,7 @@ Full-stack developer in Lima, Peru. I build websites and management systems for 
 
 Open to freelance projects and software development internships.
 
-**[ariancerna.dev](https://ariancerna.dev)** · [ariancerna.dev@gmail.com](mailto:ariancerna.dev@gmail.com)
+**[ariancerna.dev](https://ariancerna.dev)** · [LinkedIn](https://www.linkedin.com/in/ariancerna) · [ariancerna.dev@gmail.com](mailto:ariancerna.dev@gmail.com)
 
 ---
 
