@@ -1,6 +1,6 @@
 ## Arian Cerna
 
-Full-stack developer in Lima, Peru. I build websites and management systems for small businesses, and I study Systems Engineering at Universidad Tecnológica del Perú (8th term completed).
+Full-stack developer in Lima, Peru. I build websites and management systems for small businesses, and I study Systems and Computer Engineering at Universidad Tecnológica del Perú (8th term completed).
 
 Open to freelance projects and software development internships.
 
